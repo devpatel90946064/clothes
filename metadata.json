@@ -1,0 +1,6 @@
+{
+  "name": "MENZO — Premium Men's Fashion",
+  "description": "A high-end luxury e-commerce fashion marketplace for men's branded clothing, footwear, and accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
